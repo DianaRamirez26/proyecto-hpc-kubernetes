@@ -1,0 +1,42 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: flowers-block-completo
+spec:
+  completions: 16
+  parallelism: 2
+  completionMode: Indexed
+  backoffLimit: 1
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: worker
+          image: bordes:1.0
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: TOTAL_TASKS
+              value: "16"
+            - name: MAX_IMAGES
+              value: "0"
+            - name: DISTRIBUTION_STRATEGY
+              value: "block"
+            - name: DATA_DIR
+              value: /data/flowers102/jpg
+            - name: OUTPUT_DIR
+              value: /data/salida/completo-block
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+            limits:
+              memory: "512Mi"
+              cpu: "500m"
+          volumeMounts:
+            - name: datos
+              mountPath: /data
+      volumes:
+        - name: datos
+          hostPath:
+            path: /data
+            type: Directory

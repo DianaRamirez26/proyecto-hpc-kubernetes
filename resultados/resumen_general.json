@@ -1,0 +1,130 @@
+{
+    "estrategia": "lpt",
+    "modo": "Indexed Job",
+    "total_tareas": 16,
+    "total_imagenes_procesadas": 8189,
+    "total_registros_csv": 8189,
+    "total_errores": 0,
+    "tiempo_promedio_tarea_segundos": 28.5806,
+    "tiempo_maximo_tarea_segundos": 33.4597,
+    "tiempo_minimo_tarea_segundos": 25.1497,
+    "desequilibrio_maximo_sobre_promedio": 1.1707,
+    "desviacion_maxima_porcentual": 17.07,
+    "total_pixeles_borde": 186171961,
+    "total_pixeles": 2721009647,
+    "proporcion_global_bordes": 0.06842,
+    "tiempos_por_tarea": [
+        {
+            "indice": 0,
+            "nodo": "flowers-completo-0",
+            "imagenes": 512,
+            "tiempo_segundos": 33.4597,
+            "errores": 0
+        },
+        {
+            "indice": 1,
+            "nodo": "flowers-completo-1",
+            "imagenes": 511,
+            "tiempo_segundos": 33.4528,
+            "errores": 0
+        },
+        {
+            "indice": 2,
+            "nodo": "flowers-completo-2",
+            "imagenes": 512,
+            "tiempo_segundos": 25.8408,
+            "errores": 0
+        },
+        {
+            "indice": 3,
+            "nodo": "flowers-completo-3",
+            "imagenes": 512,
+            "tiempo_segundos": 27.4342,
+            "errores": 0
+        },
+        {
+            "indice": 4,
+            "nodo": "flowers-completo-4",
+            "imagenes": 512,
+            "tiempo_segundos": 25.5687,
+            "errores": 0
+        },
+        {
+            "indice": 5,
+            "nodo": "flowers-completo-5",
+            "imagenes": 511,
+            "tiempo_segundos": 26.1973,
+            "errores": 0
+        },
+        {
+            "indice": 6,
+            "nodo": "flowers-completo-6",
+            "imagenes": 512,
+            "tiempo_segundos": 29.2395,
+            "errores": 0
+        },
+        {
+            "indice": 7,
+            "nodo": "flowers-completo-7",
+            "imagenes": 512,
+            "tiempo_segundos": 25.1497,
+            "errores": 0
+        },
+        {
+            "indice": 8,
+            "nodo": "flowers-completo-8",
+            "imagenes": 511,
+            "tiempo_segundos": 30.7477,
+            "errores": 0
+        },
+        {
+            "indice": 9,
+            "nodo": "flowers-completo-9",
+            "imagenes": 512,
+            "tiempo_segundos": 27.2762,
+            "errores": 0
+        },
+        {
+            "indice": 10,
+            "nodo": "flowers-completo-10",
+            "imagenes": 512,
+            "tiempo_segundos": 28.0054,
+            "errores": 0
+        },
+        {
+            "indice": 11,
+            "nodo": "flowers-completo-11",
+            "imagenes": 512,
+            "tiempo_segundos": 29.2135,
+            "errores": 0
+        },
+        {
+            "indice": 12,
+            "nodo": "flowers-completo-12",
+            "imagenes": 512,
+            "tiempo_segundos": 27.4699,
+            "errores": 0
+        },
+        {
+            "indice": 13,
+            "nodo": "flowers-completo-13",
+            "imagenes": 512,
+            "tiempo_segundos": 27.6446,
+            "errores": 0
+        },
+        {
+            "indice": 14,
+            "nodo": "flowers-completo-14",
+            "imagenes": 512,
+            "tiempo_segundos": 28.8738,
+            "errores": 0
+        },
+        {
+            "indice": 15,
+            "nodo": "flowers-completo-15",
+            "imagenes": 512,
+            "tiempo_segundos": 31.7165,
+            "errores": 0
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "imagenes": 8189,
+    "tiempo_p1_segundos": 631.0,
+    "tiempo_p2_segundos": 261.0,
+    "speedup": 2.4176,
+    "eficiencia_porcentual": 120.88,
+    "reduccion_tiempo_porcentual": 58.64,
+    "fraccion_serial_amdahl_estimada": -0.1727,
+    "interpretacion_amdahl": "Estimacion negativa; no es una fraccion serial fisicamente valida. El resultado superlineal requiere considerar efectos del entorno."
+}

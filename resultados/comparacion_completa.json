@@ -1,0 +1,44 @@
+[
+    {
+        "estrategia": "Block",
+        "tiempo_job_segundos": 259,
+        "tareas": 16,
+        "imagenes": 8189,
+        "errores": 0,
+        "tiempo_promedio_tarea": 28.6894,
+        "tiempo_maximo_tarea": 40.1787,
+        "tiempo_minimo_tarea": 24.3816,
+        "desequilibrio_maximo_promedio": 1.4005,
+        "archivos_csv": 16,
+        "archivos_json": 16,
+        "imagenes_png": 8189
+    },
+    {
+        "estrategia": "Cyclic",
+        "tiempo_job_segundos": 254,
+        "tareas": 16,
+        "imagenes": 8189,
+        "errores": 0,
+        "tiempo_promedio_tarea": 27.7266,
+        "tiempo_maximo_tarea": 38.0476,
+        "tiempo_minimo_tarea": 23.9842,
+        "desequilibrio_maximo_promedio": 1.3722,
+        "archivos_csv": 16,
+        "archivos_json": 16,
+        "imagenes_png": 8189
+    },
+    {
+        "estrategia": "LPT",
+        "tiempo_job_segundos": 261,
+        "tareas": 16,
+        "imagenes": 8189,
+        "errores": 0,
+        "tiempo_promedio_tarea": 28.5806,
+        "tiempo_maximo_tarea": 33.4597,
+        "tiempo_minimo_tarea": 25.1497,
+        "desequilibrio_maximo_promedio": 1.1707,
+        "archivos_csv": 16,
+        "archivos_json": 16,
+        "imagenes_png": 8189
+    }
+]
