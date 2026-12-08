@@ -1,0 +1,12 @@
+{
+    "indice": 14,
+    "total_tareas": 16,
+    "estrategia": "lpt",
+    "nodo": "experimento-lpt-14",
+    "imagenes_asignadas": 512,
+    "imagenes_procesadas": 512,
+    "errores": 0,
+    "total_pixeles_borde": 11149481,
+    "total_pixeles": 171603738,
+    "tiempo_total_segundos": 27.293
+}

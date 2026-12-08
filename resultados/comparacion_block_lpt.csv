@@ -1,0 +1,3 @@
+estrategia,tareas,imagenes_asignadas,imagenes_procesadas,errores,tiempo_suma_tareas,tiempo_promedio,tiempo_minimo,tiempo_maximo,desequilibrio
+BLOCK,16,400,400,0,25.2879,1.5805,1.3837,1.8181,1.3139
+LPT,16,400,400,0,25.3286,1.583,1.4437,1.705,1.181

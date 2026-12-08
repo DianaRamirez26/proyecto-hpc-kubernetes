@@ -15,15 +15,15 @@ spec:
 
       containers:
         - name: worker
-          image: bordes:1.0
-          imagePullPolicy: IfNotPresent
+          image: ghcr.io/dianaramirez26/bordes:1.0
+          imagePullPolicy: Always
 
           env:
             - name: TOTAL_TASKS
               value: "16"
 
             - name: MAX_IMAGES
-              value: "400"
+              value: "8189"
 
             - name: DISTRIBUTION_STRATEGY
               value: "block"
@@ -32,7 +32,7 @@ spec:
               value: /data/flowers102/jpg
 
             - name: OUTPUT_DIR
-              value: /data/salida/experimentos/block
+              value: /data/salida/experimentos/completo/block
 
           resources:
             requests:

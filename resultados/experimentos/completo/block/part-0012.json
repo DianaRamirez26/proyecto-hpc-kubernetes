@@ -1,0 +1,12 @@
+{
+    "indice": 12,
+    "total_tareas": 16,
+    "estrategia": "block",
+    "nodo": "experimento-block-12",
+    "imagenes_asignadas": 512,
+    "imagenes_procesadas": 512,
+    "errores": 0,
+    "total_pixeles_borde": 11893962,
+    "total_pixeles": 170555213,
+    "tiempo_total_segundos": 28.396
+}
